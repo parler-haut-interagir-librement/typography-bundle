@@ -21,26 +21,26 @@
     "homepage": "https://ph-il.ca",
     "require": {
         "php": ">=8.5",
-        "phil/typography": "^0.2@dev",
+        "phil/typography": "^0.3@dev",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
-        "symfony/translation-contracts": "^3.6"
+        "symfony/translation-contracts": "^3.8"
     },
     "require-dev": {
-        "phil/ujo": "^0.1@dev",
+        "phil/ujo": "^0.2@dev",
         "phil/ujo-bundle": "^0.1@dev",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
         "symfony/event-dispatcher": "^8.2",
-        "symfony/form": "^8.2",
+        "symfony/form": "^8.2.2",
         "symfony/framework-bundle": "^8.2",
-        "symfony/http-kernel": "^8.2",
+        "symfony/http-kernel": "^8.2.2",
         "symfony/options-resolver": "^8.2",
         "symfony/translation": "^8.2",
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
-        "symfony/validator": "^8.2",
-        "twig/twig": "^3.21"
+        "symfony/validator": "^8.2.2",
+        "twig/twig": "^3.31.1"
     },
     "suggest": {
         "phil/ujo-bundle": "For typographic fixes on the HTML of UJO documents",
