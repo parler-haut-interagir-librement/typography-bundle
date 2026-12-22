@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=c2c5474fa99152c2a114aecd3637bb9f93ed6a8e2b192b0903f8e20ce3289ca6 -->
+<!-- phil-dev source-sha256=aeab7e9a440955462977cfe7f41b2c35a7fcf52b749353862194d76fe9bc870b -->
 # phil/typography-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/typography-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/typography-bundle)
 
 **Des guillemets typographiques, des tirets, des espaces françaises et des césures conditionnelles partout où une
 application Symfony affiche du texte.**
@@ -66,7 +68,7 @@ phil_typography:
 
 ## Prérequis
 
-PHP 8.5 ou plus récent, Symfony 8.2 et `phil/typography`. Twig 3.21, pour les filtres ; `symfony/translation`, pour
+PHP 8.5 ou plus récent, Symfony 8.2 et `phil/typography`. Twig 3.32.1, pour les filtres ; `symfony/translation`, pour
 la locale de la requête ; `phil/ujo-bundle`, pour l'intégration UJO.
 
 ## Contribuer

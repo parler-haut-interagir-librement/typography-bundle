@@ -27,7 +27,7 @@
         "symfony/translation-contracts": "^3.8"
     },
     "require-dev": {
-        "phil/ujo": "^0.2@dev",
+        "phil/ujo": "^0.3@dev",
         "phil/ujo-bundle": "^0.1@dev",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
@@ -40,7 +40,10 @@
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
         "symfony/validator": "^8.2.2",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.32.1"
+    },
+    "conflict": {
+        "twig/twig": "<3.32.1"
     },
     "suggest": {
         "phil/ujo-bundle": "For typographic fixes on the HTML of UJO documents",
